@@ -1,0 +1,5 @@
+{
+  "name": "Antes de partilhar, verifica",
+  "description": "Uma micro-app para ajudar os utilizadores a avaliar a fiabilidade de publicações antes de as partilharem, respondendo a quatro perguntas simples e recebendo uma recomendação gerada por IA.",
+  "requestFramePermissions": []
+}
